@@ -1,0 +1,5 @@
+{
+  "name": "Consolidador de Extratos Fronteira",
+  "description": "Aplicativo inteligente para consolidação automática de extratos de ICMS Fronteira via IA, com extração de dados e exportação para Excel.",
+  "requestFramePermissions": []
+}
